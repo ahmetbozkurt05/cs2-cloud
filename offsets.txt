@@ -1,1 +1,6 @@
-
+dwEntityList=0x19DE6B8
+dwLocalPlayerPawn=0x1824A18
+dwViewMatrix=0x1A20CF0
+m_iTeamNum=0x3E3
+m_iHealth=0x344
+m_vOldOrigin=0x127C
